@@ -1,0 +1,180 @@
+2026-01-05 02:01:52,760 - INFO - Application starting...
+2026-01-05 02:01:52,760 - INFO - Looking for index.html at: C:\Users\Renz\Desktop\Recsys\index.html
+2026-01-05 02:01:52,790 - INFO - API object created
+2026-01-05 02:01:52,810 - INFO - CSV load result: {'success': True, 'candidates': 5, 'jobs': 0}
+2026-01-05 02:01:52,810 - INFO - Window created, starting webview...
+2026-01-05 02:07:07,161 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:09,734 - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 674
+2026-01-05 02:07:09,738 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:21,842 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:33,851 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:33,862 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:36,662 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:36,675 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:39,013 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:39,023 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:41,656 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:41,662 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:43,947 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:43,955 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:46,457 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:46,462 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:48,736 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:48,743 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:51,272 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:51,282 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:53,577 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 02:07:53,587 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 02:07:56,081 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:26:22,169 - INFO - Application starting...
+2026-01-05 04:26:22,171 - INFO - Looking for index.html at: C:\Users\Renz\Desktop\Recsys\index.html
+2026-01-05 04:26:22,191 - INFO - API object created
+2026-01-05 04:26:22,331 - INFO - CSV load result: {'success': True, 'candidates': 5, 'jobs': 0}
+2026-01-05 04:26:22,344 - INFO - Window created, starting webview...
+2026-01-05 04:27:20,670 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:23,142 - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 674
+2026-01-05 04:27:23,158 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:35,224 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:47,280 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:49,855 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:27:49,889 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:52,104 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:27:52,115 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:54,277 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:27:54,281 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:56,624 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:27:56,633 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:27:59,001 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:27:59,021 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:28:01,368 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:28:01,381 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:28:03,608 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:28:03,629 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:28:06,012 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 04:28:06,020 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 04:28:08,267 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:53:48,505 - INFO - ============================================================
+2026-01-05 06:53:48,508 - INFO - Application starting...
+2026-01-05 06:53:48,508 - INFO - Python version: 3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]
+2026-01-05 06:53:48,508 - INFO - Frozen: False
+2026-01-05 06:53:48,508 - INFO - Log file: recrewt_debug.log
+2026-01-05 06:53:48,508 - INFO - Running as script, base path: C:\Users\Renz\Desktop\Recsys
+2026-01-05 06:53:48,508 - INFO - Looking for index.html at: C:\Users\Renz\Desktop\Recsys\index.html
+2026-01-05 06:53:48,508 - INFO - Creating API instance...
+2026-01-05 06:53:48,516 - INFO - API object created successfully
+2026-01-05 06:53:48,516 - INFO - Loading initial CSV data...
+2026-01-05 06:53:48,533 - INFO - CSV load result: {'success': True, 'candidates': 5, 'jobs': 0}
+2026-01-05 06:53:48,534 - INFO - Creating webview window...
+2026-01-05 06:53:48,534 - INFO - Window created successfully
+2026-01-05 06:53:48,534 - INFO - Starting webview...
+2026-01-05 06:53:48,534 - INFO - Debug mode: True
+2026-01-05 06:53:49,384 - DEBUG - Using WinForms / Chromium
+2026-01-05 06:53:49,438 - DEBUG - Comon path for local URLs: C:\Users\Renz\Desktop\Recsys
+2026-01-05 06:53:49,438 - DEBUG - HTTP server root path: C:\Users\Renz\Desktop\Recsys
+2026-01-05 06:53:51,932 - DEBUG - before_load event fired. injecting pywebview object
+2026-01-05 06:53:51,934 - DEBUG - Loading JS files from C:\Users\Renz\anaconda3\envs\recrewt\Lib\site-packages\webview\js
+2026-01-05 06:53:52,011 - DEBUG - _pywebviewready event fired
+2026-01-05 06:53:52,025 - DEBUG - loaded event fired
+2026-01-05 06:54:05,403 - INFO - get_recommendations called with 5 candidates
+2026-01-05 06:54:05,408 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:07,638 - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 674
+2026-01-05 06:54:07,646 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:19,734 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:22,111 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:22,120 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:24,520 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:24,533 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:26,726 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:26,734 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:28,941 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:28,953 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:31,265 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:31,274 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:33,670 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:33,679 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:35,999 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:36,006 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:38,350 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:38,356 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:40,670 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:40,675 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:54:43,094 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:54:43,099 - INFO - Returning 5 results
+2026-01-05 06:54:49,397 - INFO - Application closed
+2026-01-05 06:55:38,754 - INFO - Application starting...
+2026-01-05 06:55:38,754 - INFO - Looking for index.html at: C:\Users\Renz\Desktop\Recsys\index.html
+2026-01-05 06:55:38,759 - INFO - API object created
+2026-01-05 06:55:38,764 - INFO - CSV load result: {'success': True, 'candidates': 5, 'jobs': 0}
+2026-01-05 06:55:38,765 - INFO - Window created, starting webview...
+2026-01-05 06:55:46,465 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:55:48,494 - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 674
+2026-01-05 06:55:48,497 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:00,561 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:02,809 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:02,817 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:05,268 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:05,275 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:07,630 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:07,636 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:10,027 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:10,038 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:12,420 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:12,430 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:14,867 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:14,879 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:17,085 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:17,092 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:19,465 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:19,474 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:21,727 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:56:21,730 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:56:23,964 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:15,233 - INFO - Application starting...
+2026-01-05 06:57:15,234 - INFO - Looking for index.html at: C:\Users\Renz\Desktop\Recsys\index.html
+2026-01-05 06:57:15,235 - INFO - API object created
+2026-01-05 06:57:15,243 - INFO - CSV load result: {'success': True, 'candidates': 5, 'jobs': 0}
+2026-01-05 06:57:15,246 - INFO - Window created, starting webview...
+2026-01-05 06:57:23,743 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:25,777 - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 674
+2026-01-05 06:57:25,780 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:37,430 - DEBUG - http://localhost:11434 "POST /api/generate HTTP/1.1" 200 None
+2026-01-05 06:57:37,438 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:39,607 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:39,614 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:42,028 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:42,040 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:44,395 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:44,404 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:46,761 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:46,774 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:48,981 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:48,993 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:51,425 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:51,444 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:53,642 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:53,655 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:56,027 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:56,045 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:57:58,232 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:57:58,243 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:00,625 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:21,651 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:24,035 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:24,044 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:26,388 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:26,399 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:28,766 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:28,775 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:31,166 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:31,180 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:33,418 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:33,424 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:35,800 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:35,824 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:38,180 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:38,191 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:40,635 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:40,653 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:42,939 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-01-05 06:58:42,951 - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-01-05 06:58:45,149 - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None

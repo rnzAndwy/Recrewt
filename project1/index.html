@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recrewt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <h2><span class="icon">🎯</span><span>Recrewt</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" data-page="matcher">
+                <span class="icon">🔍</span><span>Match Candidates</span>
+            </a></li>
+            <li><a href="#" class="nav-item" data-page="candidates">
+                <span class="icon">👥</span><span>Manage Candidates</span>
+            </a></li>
+            <li><a href="#" class="nav-item" data-page="results">
+                <span class="icon">📊</span><span>Results</span>
+            </a></li>
+            <li><a href="#" class="nav-item" data-page="about">
+                <span class="icon">ℹ️</span><span>About</span>
+            </a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Matcher Page (Job Description Entry) -->
+        <div id="matcher" class="page active">
+            <div class="page-header">
+                <h1>Enter Job Requirements</h1>
+                <p>Describe the position you're looking to fill</p>
+            </div>
+
+            <div class="input-section">
+                <div class="input-card">
+                    <label for="job-desc">Job Description</label>
+                    <textarea id="job-desc" placeholder="e.g., Need a chef with or without experience that can cook and prepare dishes for customers with experience in cooking and culinary skills..."></textarea>
+                </div>
+
+                <button class="btn success large" onclick="analyzeJob()">
+                    <span>🚀</span> Analyze & Match Candidates
+                </button>
+            </div>
+        </div>
+
+        <!-- Candidates Management Page -->
+        <div id="candidates" class="page">
+            <div class="page-header">
+                <h1>Manage Candidate Profiles</h1>
+                <p>Add and manage candidate information - changes saved only when clicking Save</p>
+            </div>
+
+            <div class="input-section">
+                <div class="input-card">
+                    <label>Candidate Profiles</label>
+                    <div id="candidates-list"></div>
+                    
+                    <div style="display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap;">
+                        <button class="btn primary" onclick="addCandidate()">
+                            <span>➕</span> Add Candidate
+                        </button>
+                        <button class="btn success" onclick="saveCandidates()">
+                            <span>💾</span> Save to CSV
+                        </button>
+                        <button class="btn primary" onclick="loadCandidatesFromCSV()">
+                            <span>📂</span> Load from CSV
+                        </button>
+                        <button class="btn primary" onclick="loadSampleData()">
+                            <span>📋</span> Load Sample Data
+                        </button>
+                        <button class="btn danger" onclick="clearAllCandidates()">
+                            <span>🗑️</span> Clear All
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Page -->
+        <div id="results" class="page">
+            <div class="page-header">
+                <h1>Matching Results</h1>
+                <p>Ranked candidates based on AI analysis</p>
+            </div>
+
+            <div id="results-container" class="results-grid"></div>
+            <div id="no-results" class="empty-state">
+                Enter a job description and analyze to see results here
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <div class="page-header">
+                <h1>About AI Matcher</h1>
+                <p>Advanced semantic matching technology with CSV storage</p>
+            </div>
+
+            <div class="about-content">
+                <div class="feature-card">
+                    <h3>🧠 Domain-Aware Analysis</h3>
+                    <p>Understands industry-specific terminology across culinary, healthcare, engineering, and more</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📊 Multi-Factor Scoring</h3>
+                    <p>Evaluates semantic similarity, domain match, education alignment, and experience fit</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Intelligent Matching</h3>
+                    <p>Recognizes related fields and gives partial credit for transferable skills</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Accurate Rankings</h3>
+                    <p>Properly ranks candidates from best match to low match based on qualifications</p>
+                </div>
+                <div class="feature-card">
+                    <h3>💾 CSV Storage</h3>
+                    <p>Persistent data storage using CSV files - no database required</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Model Caching</h3>
+                    <p>LLaMA model caching improves performance by reducing repeated loading</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
